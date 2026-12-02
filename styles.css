@@ -31,7 +31,7 @@ p { margin: 0; line-height: 1.55; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; }
 .brand .moon { width: 34px; height: 34px; flex: none; display: block; }
 .brand .wm { font: 800 20px/1 var(--brand); letter-spacing: -.3px; }
-.brand .wm small { display: block; font: 700 11px/1 var(--brand); letter-spacing: 0; margin-top: 4px; color: var(--muted); }
+.brand .wm small { display: block; font: 700 15px/1 var(--brand); letter-spacing: 0; margin-top: 4px; color: var(--muted); }
 .top nav { display: flex; gap: 20px; align-items: center; font-size: 15px; }
 
 /* buttons: pills */
